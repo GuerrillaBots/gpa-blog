@@ -10,15 +10,17 @@ faq:
     a: "Because every RPA bot costs weeks of a developer's time, so a CoE has to rank processes by return and fund the top of the list. A process that takes a team two hours a week never clears that bar. That is sensible prioritisation, but it means the long tail stays manual."
   - q: "What kind of processes sit in the long tail?"
     a: "Weekly portal downloads, monthly MIS packs, reconciliations across two or three systems, report reformatting, data copied from a sheet into a web form. Real, recurring work that matters to the team doing it and is too small to win a funded automation project."
-  - q: "Is long-tail automation the same as citizen development?"
-    a: "It's the same goal. Citizen development tried to reach the long tail by giving business users a simplified developer tool. Where programmes stalled, it was usually because the tool recorded clicks without understanding the process, and nothing owned the automation after it was built."
+  - q: "Haven't business-user automation programmes tried this before?"
+    a: "They have. Earlier programmes tried to reach the long tail by giving business users a simplified developer tool. Where they stalled, it was usually because the tool recorded clicks without understanding the process, and nothing owned the automation after it was built."
   - q: "How does Guerrilla Process Automation relate to the long tail?"
-    a: "Guerrilla Process Automation (GPA) is an approach built for the long tail. The person who knows the work records it, the automation runs on machines IT has already approved, and the CoE can see every bot that's running. The build gets cheap enough that the business case floor stops mattering."
+    a: "Guerrilla Process Automation (GPA) is an approach built for the long tail. The person who knows the work records it, the automation runs on the team's own PCs, with IT's knowledge. Bots belong to a team and are shared by role, and each run leaves a record. The build gets cheap enough that the business case floor stops mattering."
   - q: "Does long-tail automation replace the CoE?"
     a: "No. The CoE keeps the high-volume core it was built for and gains a way to reach the rest without hiring a developer per process. A long-tail bot that grows in volume can graduate into the CoE's pipeline with the real exceptions already documented."
 ---
 
 Long-tail automation is the automation of the many small processes that each save a team a few hours a week: the portal download every Monday, the MIS pack every month-end, the reconciliation across three systems. The automation industry has used the term for years, and it describes the work that enterprise RPA programmes almost never reach. RPA doesn't fail at these processes. It never gets to them, because the economics of building a bot rule them out before anyone writes a line of code.
+
+Some people call this the long tail. We call it the last mile, and we've [written about why](https://guerrillabots.com/blog/last-mile-automation).
 
 **TL;DR**
 
@@ -26,7 +28,7 @@ Long-tail automation is the automation of the many small processes that each sav
 - Automation vendors use the same picture. UiPath calls large processes like invoice handling the "short tail" and describes the long tail as employee-led automation that "only your employees can identify".
 - RPA programmes rarely get far down the tail. In Deloitte's 2020 survey, only 13% of organisations had scaled past 50 automations.
 - The reason is cost per bot, not technology. When every bot takes weeks of developer time, the CoE has to fund the top of the list, and the long tail stays manual.
-- Reaching the long tail takes a cheaper build, by the people who know the work, on machines IT already approved, with the CoE still able to see every bot. That is what Guerrilla Process Automation is for.
+- Reaching the long tail takes a cheaper build, by the people who know the work, on the team's own PCs, with every bot belonging to a team. That is what Guerrilla Process Automation is for.
 
 Jump to: [Where the term comes from](#where-the-term-comes-from) · [What lives in the long tail](#what-lives-in-the-long-tail) · [Why RPA never reaches it](#why-rpa-never-reaches-it) · [What it takes](#what-it-takes-to-automate-the-long-tail) · [FAQ](#frequently-asked-questions)
 
@@ -74,9 +76,9 @@ If cost per bot is what rules the long tail out, then reaching it means changing
 
 **The build takes days, not a project.** The usual path from request to live bot (queue, requirements, build, test, deploy) runs to weeks. When the person who does the work records it and it goes live in days, the business case floor stops mattering, and a process that saves two hours a week is worth doing.
 
-**It runs where the work already happens.** Long-tail work happens on the team's own laptops, in the browser and in Excel, on machines IT has already approved and secured. A bot that runs there doesn't need a new server, a robot account or a new access request for every process.
+**It runs where the work already happens.** Long-tail work happens on the team's own laptops, in the browser and in Excel, on PCs the company already manages, with IT's knowledge. A bot that runs there doesn't need a new server, a robot account or a new access request for every process.
 
-**The CoE can see every bot.** This is where citizen development often went wrong. Business users built automations nobody else could see, and when one broke there was no inventory, no owner and no way to recover. Long-tail automation has to be visible to the CoE from the first bot: who built it, what it touches and when it last ran. That's what lets the CoE support it and, when a bot grows in volume, take it into its own pipeline with the real exceptions already written down.
+**Every bot belongs to a team.** This is where earlier business-user programmes often went wrong. Business users built automations nobody else could see, and when one broke there was no inventory, no owner and no way to recover. Bots are shared by role, and each run leaves a record (which steps ran, and when) in our cloud.
 
 That combination is what we call [Guerrilla Process Automation](/blog/what-is-gpa). It enters team by team, and the CoE adopts it formally. The long tail of processes is the last mile of work, and it ends at someone's desk.
 
@@ -94,13 +96,13 @@ Because every RPA bot costs weeks of a developer's time, so a CoE has to rank pr
 
 Weekly portal downloads, monthly MIS packs, reconciliations across two or three systems, report reformatting, data copied from a sheet into a web form. Real, recurring work that matters to the team doing it and is too small to win a funded automation project.
 
-### Is long-tail automation the same as citizen development?
+### Haven't business-user automation programmes tried this before?
 
-It's the same goal. Citizen development tried to reach the long tail by giving business users a simplified developer tool. Where programmes stalled, it was usually because the tool recorded clicks without understanding the process, and nothing owned the automation after it was built.
+They have. Earlier programmes tried to reach the long tail by giving business users a simplified developer tool. Where they stalled, it was usually because the tool recorded clicks without understanding the process, and nothing owned the automation after it was built.
 
 ### How does Guerrilla Process Automation relate to the long tail?
 
-Guerrilla Process Automation (GPA) is an approach built for the long tail. The person who knows the work records it, the automation runs on machines IT has already approved, and the CoE can see every bot that's running. The build gets cheap enough that the business case floor stops mattering.
+Guerrilla Process Automation (GPA) is an approach built for the long tail. The person who knows the work records it, the automation runs on the team's own PCs, with IT's knowledge. Bots belong to a team and are shared by role, and each run leaves a record. The build gets cheap enough that the business case floor stops mattering.
 
 ### Does long-tail automation replace the CoE?
 
@@ -110,7 +112,7 @@ No. The CoE keeps the high-volume core it was built for and gains a way to reach
 
 ## Where to go from here
 
-**You run a CoE and the pipeline won't reach the tail.** Read [RPA vs No-Code vs GPA](/blog/rpa-vs-no-code-vs-gpa) for how the three ways of automating split the work, and why citizen development stalled.
+**You run a CoE and the pipeline won't reach the tail.** Read [RPA vs No-Code vs GPA](/blog/rpa-vs-no-code-vs-gpa) for how the three ways of automating split the work, and why earlier business-user tools stalled.
 
 **You want the category in one page.** Read [What is Guerrilla Process Automation?](/blog/what-is-gpa)
 
